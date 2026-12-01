@@ -12,11 +12,11 @@
 
 stdenvNoCC.mkDerivation {
   pname = "tpeap";
-  version = "6.3.0.111";
+  version = "6.3.0.112";
 
   src = fetchurl {
-    url = "https://static.tp-link.com/upload/software/2026/202610/20261016/Omada_Network_Application_v6.3.0.111_linux_x64_20261009150926.tar.gz";
-    hash = "sha256-xLMtX32tQp6bOzo7pQXkKiik3uUlwpIJKbgoqsbhpPE=";
+    url = "https://static.tp-link.com/upload/software/2026/202611/20261125/Omada_Network_Application_v6.3.0.112_linux_x64_20261111091118.tar.gz";
+    hash = "sha256-OdaZL4Rq7zrV9oQrocrEXQcvsmErAOHoItoNi+YGpWw=";
   };
 
   dontConfigure = true;
